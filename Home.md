@@ -1,0 +1,18 @@
+Welcome to the KiiConf wiki!
+
+## Loading Firmware
+* [Infinity 60%](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
+
+## International Keyboard Layouts
+
+The USB HID spec only defines US ANSI keyboard layouts. Your OS actually does the conversion from a US ANSI keyboard layout to your specific layout.
+
+The easiest way to figure out where (most) of the keys are on your keyboard would be to set (in your OS) your non-US ANSI keyboard to US English then press each key. The resulting key is what you should assign in the configurator.
+
+Some keys do not have US ANSI equivalents. I'd recommend looking at the USB HID Usage Tables Chapter 10 for information on extra keys.
+
+## Links
+* [USB HID](http://www.usb.org/developers/hidpage/)
+* [USB HID Spec](http://www.usb.org/developers/hidpage/HID1_11.pdf)
+* [USB HID Usage Tables](http://www.usb.org/developers/hidpage/Hut1_12v2.pdf) <- This is what you're interested in
+* [KLL Spec 0.3b](https://www.overleaf.com/read/zzqbdwqjfwwf)
