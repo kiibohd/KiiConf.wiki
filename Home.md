@@ -12,7 +12,7 @@ The easiest way to figure out where (most) of the keys are on your keyboard woul
 Another way to think about it, is to visually compare to a US ANSI keyboard. Use these keys (and their position) when doing the configuration. Should work for most keys.
 ![US ANSI Layout](https://mdn.mozillademos.org/files/3374/KB_United_States.svg)
 
-Some keys do not have US ANSI equivalents. I'd recommend looking at the USB HID Usage Tables Chapter 10 for information on extra keys.
+Some keys do not have US ANSI equivalents, you will find these in the key picker under the configurator.
 
 ## Links
 * [USB HID](http://www.usb.org/developers/hidpage/)
