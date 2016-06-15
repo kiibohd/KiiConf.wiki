@@ -1,0 +1,7 @@
+# [Usage](#how-do-i-use-this-thing)
+
+The [configurator](configurator.inputclub.com) is easy to use. 
+
+1. Click on the key that you want to re-assign.
+2. Either press the key on your keyboard which you want to assign to that key. OR
+3. Click one of the special keys below the keyboard layout to assign it to the selected key.
