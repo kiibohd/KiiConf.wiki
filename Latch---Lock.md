@@ -1,1 +1,1 @@
-(#testing-latch-link)
+[latch](#testing-latch-link)
