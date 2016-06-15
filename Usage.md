@@ -1,6 +1,8 @@
 # [Usage](#how-do-i-use-this-thing)
 
-The [configurator](configurator.inputclub.com) is easy to use. 
+The [configurator](configurator.inputclub.com) is easy to use.
+
+[Configurator](http://i.imgur.com/szPFmdY.jpg)
 
 1. Click on the key that you want to re-assign.
 2. Either press the key on your keyboard which you want to assign to that key. OR
