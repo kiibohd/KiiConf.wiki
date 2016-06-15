@@ -20,3 +20,7 @@ LATCH1, 2, 3, etc. indicate which layer you want to latch to.
 
 Example:
 I have created an arrow cluster on layer 3. I want to create a latch key so that I can latch to that layer. I would use LATCH3.
+
+# [F1 vs _f1_](#f1vsf1)
+
+F1 is Function 1 or F1 on your keyboard. _f1_ is function layer number 1. 
