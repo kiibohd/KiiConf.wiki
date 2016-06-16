@@ -1,6 +1,6 @@
 # [Usage](#how-do-i-use-this-thing)
 
-The <a href="http://configurator.inputclub.com" target="_blank">configurator</a href> is easy to use.
+The <a href="http://configurator.inputclub.com" target="_blank">configurator</a> is easy to use.
 
 [Configurator](http://i.imgur.com/szPFmdY.jpg)
 
