@@ -2,6 +2,9 @@ Welcome to the KiiConf wiki!
 
 ## Loading Firmware
 * [Infinity 60%](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
+* [WhiteFox](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
+* [Infinity ErgoDox](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
+* [K-Type](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
 
 ## International Keyboard Layouts
 
