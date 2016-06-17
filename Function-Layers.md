@@ -1,6 +1,10 @@
 # [Lock](#lock)
 
-Layer lock acts like caps lock. If you assign this function to a key, that key will permanently lock that specific layer until you press the key again to unlock it.
+LOCK acts like caps lock. If you assign this function to a key, that key will permanently lock that specific layer until you press the key again to unlock it.
+
+Example:
+
+I want to lock to layer 3, I assign a key to LOCK3
 
 # Lock 1-7
 
