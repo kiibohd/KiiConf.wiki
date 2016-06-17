@@ -1,11 +1,5 @@
 Welcome to the KiiConf wiki!
 
-## Loading Firmware
-* [Infinity 60%](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
-* [WhiteFox](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
-* [Infinity ErgoDox](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
-* [K-Type](https://github.com/kiibohd/controller/wiki/Loading-DFU-Firmware)
-
 ## International Keyboard Layouts
 
 The USB HID spec only defines US ANSI keyboard layouts. Your OS actually does the conversion from a US ANSI keyboard layout to your specific layout.
