@@ -30,9 +30,9 @@
  1) (First time only) Download [Zadig](http://zadig.akeo.ie/)
     1) With your K-Type in Flash mode you should see an entry in the Zadig dropdown entitled symply "K-Type"
     2) With the "WinUSB" driver selected click the "Install Driver" button
- 2) Download [dfu-uti](http://dfu-util.sourceforge.net/) and unzip to a folder
+ 2) Download [dfu-util](http://dfu-util.sourceforge.net/) and unzip to a folder
  3) Copy the `kiibohd.dfu.bin` file from the unpacked firmware zip file into the `dfu-util` directory
  4) Open a command prompt (Start => cmd.exe)
- 5) Change directories to the `dfu0-util` directory - `cd C:\<path>\<to>\<dir>`
+ 5) Change directories to the `dfu-util` directory - `cd C:\<path>\<to>\<dir>`
  6) Execute the command `dfu-util -D kiibohd.dfu.bin`
  4) You're done, enjoy your keyboard
