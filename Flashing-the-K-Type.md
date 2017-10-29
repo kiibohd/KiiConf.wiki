@@ -4,7 +4,7 @@
 
  1) Flip your K-Type over.
  2) With the keys down you should see a small hole on the left side in the middle of the board.
- 3) Use a paperclip or other small object to press the button inside the case.
+ 3) While the keyboard is plugged in, use a paperclip or other small object to press the button inside the case.
  4) If the LEDs turn off and you see the amber light in the diffuser on the lower right (when looking at the top) it is now in flash mode.
 
 ### Configure Your Layout
