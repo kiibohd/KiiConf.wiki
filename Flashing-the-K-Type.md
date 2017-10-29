@@ -14,7 +14,7 @@
 
 ### Flashing - macOS
 
- 1) Using [homebrew](https://brew.sh/) install [dfu-uti](http://dfu-util.sourceforge.net/) - `brew install dfu-util`
+ 1) Using [homebrew](https://brew.sh/) install [dfu-util](http://dfu-util.sourceforge.net/) - `brew install dfu-util`
  2) Navigate to the directory you unzipped the firmware to
  3) With the K-Type in flash mode enter the command `dfu-util -D kiibohd.dfu.bin`
  4) You're done, enjoy your keyboard
