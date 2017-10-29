@@ -8,7 +8,7 @@
  4) If the LEDs turn off and you see the amber light in the diffuser on the lower right (when looking at the top) it is now in flash mode.
 
 ### Configure Your Layout
- 1) Configure your layout as you see fit using the configurator - [web version](https://confgurator.input.club) or [client side](https://github.com/kiibohd/configurator)
+ 1) Configure your layout as you see fit using the configurator - [web version](https://configurator.input.club) or [client side](https://github.com/kiibohd/configurator)
  2) Download the firmware zip file.
  3) Unzip it to the location of your choice.
 
