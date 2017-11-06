@@ -23,7 +23,7 @@
 
  1) Using your system package manager install [dfu-util](http://dfu-util.sourceforge.net/) (e.g. on arch linux `pacman -S dfu-util`)
  2) Navigate to the directory you unzipped the firmware to
- 3) With the K-Type in flash mode enter the command `dfu-util -D kiibohd.dfu.bin`
+ 3) With the K-Type in flash mode enter the command `dfu-util -D kiibohd.dfu.bin` (with `sudo` if needed.)
  4) You're done, enjoy your keyboard
  
 ### Flashing - Windows
